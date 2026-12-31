@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "donutsmp",
+  "version": "${version}",
+  "name": "Frantiqo's DonutSMP Mod 2.0",
+  "description": "Money tracking, protections, HUD, crafting tools and Twitch streaming utilities for DonutSMP.",
+  "authors": ["Frantiqo"],
+  "contact": {
+    "sources": "https://github.com/frantiqo/frantiqo-s-donutsmp-mod-2.0"
+  },
+  "license": "MIT",
+  "icon": "assets/donutsmp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.frantiqo.donutsmp.DonutSmpMod"],
+    "client": ["com.frantiqo.donutsmp.client.DonutSmpClient"]
+  },
+  "mixins": [
+    "donutsmp.mixins.json",
+    {
+      "config": "donutsmp.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

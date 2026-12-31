@@ -1,0 +1,14 @@
+{
+  "key.donutsmp.open_menu": "Open DonutSMP Menu",
+  "key.donutsmp.toggle_hud": "Toggle DonutSMP HUD",
+  "category.donutsmp.main": "Frantiqo's DonutSMP Mod",
+  "donutsmp.twitch.title": "Twitch API Authentication",
+  "donutsmp.twitch.client_id": "Client ID",
+  "donutsmp.twitch.connect": "Connect",
+  "donutsmp.twitch.disconnect": "Disconnect",
+  "donutsmp.twitch.cancel": "Cancel",
+  "donutsmp.twitch.hint_public": "Register a Public application at dev.twitch.tv/console",
+  "donutsmp.twitch.status.disconnected": "Not connected",
+  "donutsmp.twitch.status.connected": "Connected as %s",
+  "donutsmp.twitch.status.pending": "Authorize with code %s"
+}
